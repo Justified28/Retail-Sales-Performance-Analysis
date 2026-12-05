@@ -2,7 +2,7 @@
 
 The complete Excel workbook is hosted on Google Drive due to GitHub's browser file size restrictions.
 
-[Download the Complete Excel Workbook](https://docs.google.com/spreadsheets/d/1lQ0RDahv20UW-XzLofh5QIK0J-cSVI-z/edit?usp=drive_link&ouid=113478805141197912920&rtpof=true&sd=true)
+[Download the Complete Excel Workbook](https://1drv.ms/x/c/0285008850812661/IQB6e5TQnzdyT6HykIXpS007AfS_WeWKDMHV-JZZP4IL_Jk?e=VqbrfH)
 
 The workbook includes:
 
