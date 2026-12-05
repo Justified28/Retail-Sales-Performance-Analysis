@@ -1,4 +1,25 @@
+## Download the Complete Excel Workbook
 
+The complete Excel workbook is hosted on Google Drive due to GitHub's browser file size restrictions.
+
+[Download the Complete Excel Workbook](https://docs.google.com/spreadsheets/d/1lQ0RDahv20UW-XzLofh5QIK0J-cSVI-z/edit?usp=drive_link&ouid=113478805141197912920&rtpof=true&sd=true)
+
+The workbook includes:
+
+- Raw and cleaned data
+- Data cleaning documentation
+- Key performance indicators
+- Monthly sales analysis
+- Store performance analysis
+- Product performance analysis
+- Product category analysis
+- Returns analysis
+- PivotTables and charts
+- Interactive dashboard
+- Business findings and recommendations
+- Executive summary
+
+For the best experience, download the workbook and open it in Microsoft Excel.
 # Retail Sales Performance Analysis
 
 ## Project Overview
